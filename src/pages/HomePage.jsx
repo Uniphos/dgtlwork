@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import Footer from '../components/Footer'
 import Header from '../components/Header'
 import Icon from '../components/Icon'
+import PromoPopup from '../components/PromoPopup'
 
 const services = [
   {
@@ -202,6 +203,7 @@ export default function HomePage() {
         <Contact />
       </main>
       <Footer home />
+      <PromoPopup />
     </div>
   )
 }
